@@ -11,6 +11,8 @@ You’ll need to have "rclone" installed and configured, as the script relies on
 
 You can walk the directory tree and upload/download/delete ONE file at a time.
 
+Actions are syncronous and there is no progress indicator so it seems to be frozen when the actions take their time.
+
 I have uploaded it to GitHub. I write programs for my own personal use but I’m not a developer, and I don’t use Git, so you won’t see a history of commits there.
 
 The text strings are currently in English and Spanish, but it’s easy to see how to add another language. If anyone translates the 21 text strings into a different language and sends them to me, I will include them for other users who might be interested.
