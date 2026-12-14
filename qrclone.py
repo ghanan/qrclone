@@ -10,7 +10,7 @@ rclone = "rclone" # in linux
 # rclone = "rclone.exe" # en Windows, supongo
 
 idiomas = ('English', 'Español')
-lang = "Español" # por defecto
+lang = "English" # por defecto
 
 Español = {
     0: "Remoto",
